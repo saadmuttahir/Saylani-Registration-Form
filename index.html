@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saylani SMIT Registration Form</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+    body {
+        background-color: #fff;
+        font-family: Arial, sans-serif;
+        font-size: small;
+    }
+    /* Header Styling */
+    .header-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+    }
+    .social-icons a {
+        margin-right: 10px;
+        font-size: 20px;
+    }
+    .student-btn {
+        border: 1px solid #007bff;
+        color: #007bff;
+        padding: 6px 14px;
+        border-radius: 20px;
+        background: none;
+    }
+    .student-btn:hover {
+        background-color: #007bff;
+        color: #fff;
+    }
+    /* Tabs Styling */
+    .nav-tabs .nav-link {
+        border: 1px solid #ddd;
+        border-radius: 0;
+        color: #000;
+        font-weight: 500;
+    }
+    .nav-tabs .nav-link.active {
+        border-color: #ddd #ddd #fff;
+        color: green;
+    }
+    /* Form Styling */
+    .form-wrapper {
+        max-width: 900px;
+        margin: 30px auto;
+        background: #fff;
+        padding: 20px 30px;
+        font-size: small;
+    }
+    h3 {
+        font-weight: bold;
+        margin-top: 10px;
+    }
+    .form-control, .form-select {
+        border: 1px solid #8BC34A;
+        border-radius: 4px;
+        height: 45px;
+        font-size: small;
+        opacity: 70%;
+    }
+    .form-control:focus, .form-select:focus {
+        box-shadow: none;
+        border-color: #4CAF50;
+    }
+    label {
+        font-size: 14px;
+        font-weight: 500;
+        margin-bottom: 3px;
+        color:#0d6db7
+}
+    
+    .submit-btn {
+        background-color: #6cb4eb;
+        border: none;
+        height: 45px;
+        font-size: 16px;
+        font-weight: bold;
+    }
+    .submit-btn:hover {
+        background-color: #0d6db7;
+    }
+    ul li {
+        font-size: 13px;
+        line-height: 20px;
+    }
+    ::placeholder{
+        color:#0d6db7 ;
+        font-size: small;
+    }
+    /* .form-select{
+        font-size: small;
+        opacity: 80%;
+    } */
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<div class="container">
+    <div class="header-top">
+        <div class="social-icons">
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" width="25"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" width="25"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" width="25"></a>
+        </div>
+        <button class="student-btn"><i class="bi bi-mortarboard"></i> Student portal</button>
+    </div>
+
+    <div class="text-center">
+        <img src="https://forms.saylaniwelfare.com/static/media/logo.22bf709605809177256c.png" alt="Saylani Logo" height="70">
+        <h3>Registration Form - SMIT</h3>
+        <p>Services - Education - Registration</p>
+    </div>
+
+    <!-- Tabs -->
+    <ul class="nav nav-tabs justify-content-center mb-4">
+        <li class="nav-item">
+            <a class="nav-link active" href="index.html">Registration</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="cards.html">Download ID Card</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="result.html">Results</a>
+        </li>
+    </ul>
+</div>
+
+<!-- Form -->
+<div id="form" class="container form-wrapper">
+    <form>
+        <div class="row g-3">
+            <div class="col-md-6">
+                <label>Select country</label>
+                <select id="country-dropdown" class="form-select">
+                    <option>Select Country</option>
+                    <option>Turkey</option>
+                    <option>Pakistan</option>
+                </select>
+            </div>
+            <div class="col-md-6">
+                <label>Select city</label>
+                <select id="city-dropdown" class="form-select">
+                    <option>Select city</option>
+                    <option>Karachi</option>
+                    <option>Islamabad</option>
+                    <option>Lahore</option>
+                    <option>Quetta</option>
+                    <option>Peshawar</option>
+                </select>
+            </div>
+
+            <div class="col-md-6">
+                <label>Select course or event</label>
+                <select id="course-dropdown" class="form-select">
+                    <option>Select course or event</option>
+                    <option>Web And Mobile App Development</option>
+                    <option>Graphic Designing</option>
+                    <option>UI/UX</option>
+                    <option>Cyber Security</option>
+                </select>
+            </div>
+            <div class="col-md-6">
+                <label>Select your computer proficiency</label>
+                <select id="proficiency-dropdown" class="form-select">
+                    <option>Select your computer proficiency</option>
+                    <option>Beggining</option>
+                    <option>Intermediate</option>
+                    <option>Expert</option>
+                    <option>Professionl</option>
+                </select>
+            </div>
+
+            <div class="col-md-6">
+                <label>Full name</label>
+                <input id="inp-name" type="text" class="form-control" placeholder="Full name">
+            </div>
+            <div class="col-md-6">
+                <label>Father name</label>
+                <input  id="inp-father" type="text" class="form-control" placeholder="Father name">
+            </div>
+
+            <div class="col-md-6">
+                <label>Email</label>
+                <input  id="inp-email" type="email" class="form-control" placeholder="Email">
+            </div>
+            <div class="col-md-6">
+                <label>Phone</label>
+                <input  id="inp-phone" type="tel" class="form-control" placeholder="Phone">
+            </div>
+
+            <div class="col-md-6">
+                <label>CNIC</label>
+                <input type="text"  id="inp-cnic" class="form-control" placeholder="CNIC">
+            </div>
+            <div class="col-md-6">
+                <label>Select gender</label>
+                <select id="gender-dropdown" class="form-select">
+                    <option>Select gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                </select>
+            </div>
+
+            <div class="col-md-6">
+                <label>Date of Birth</label>
+                <input id="date-birth" type="date" class="form-control">
+            </div>
+            <div class="col-md-6">
+                <label>Address</label>
+                <input id="inp-address" type="text" class="form-control" placeholder="Address">
+            </div>
+
+            <div class="col-md-12">
+                <label>Last qualification</label>
+                <select id="qualification-dropdown" class="form-select">
+                    <option>Last qualification</option>
+                    <option>Matric</option>
+                    <option>O/A Levels</option>
+                    <option>FSC</option>
+                    <option>FA</option>
+                    <option>BSC</option>
+                    <option>Masters</option>
+                    <option>Diploma</option>
+                </select>
+            </div>
+
+            <div class="col-md-12">
+                <label>Do you have a laptop?</label>
+                <select id="laptop-dropdown" class="form-select">
+                    <option>Do you have a laptop?</option>
+                    <option>Yes</option>
+                    <option>No</option>
+                </select>
+            </div>
+
+            <div class="col-md-12">
+                <label>Picture</label>
+                <input id="picture" type="file" class="form-control">
+            </div>
+
+            <div class="col-md-12">
+                <ul>
+                    <li>Kindly, carefully select the data and once submitted it cannot be corrected.</li>
+                    <li>Providing wrong information will lead to cancellation of admission.</li>
+                    <li>Students must follow attendance requirements strictly.</li>
+                    <li>All rules & regulations of Saylani Welfare Trust must be followed.</li>
+                </ul>
+            </div>
+
+            <div class="col-md-12 form-check">
+                <input id="checkbox" type="checkbox" class="form-check-input" id="robotCheck">
+                <label class="form-check-label" for="robotCheck">I’m not a robot</label>
+            </div>
+
+            <div class="col-md-12">
+                <button  type="submit" id="register-btn" class="btn submit-btn w-100">SUBMIT</button>
+            </div>
+        </div>
+    </form>
+</div>
+
+<script type="module" src="app.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script  src="https://unpkg.com/@supabase/supabase-js@2"></script>
+</body>
+</html>
